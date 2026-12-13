@@ -90,6 +90,7 @@ useful to share the fruits of that labor.
 |  80 | [Westen, Drew. The Political Brain.](summaries/80_westen_political_brain.md)                                                                                                       | [Publisher](https://www.hachettebookgroup.com/titles/drew-westen/the-political-brain/9781586485733/)                       |
 |  81 | [Yunus, Muhammad. Banker to the Poor.](summaries/81_yunus_banker_to_the_poor.md)                                                                                                   | [Publisher](https://www.hachettebookgroup.com/titles/muhammad-yunus/banker-to-the-poor/9781586481988/)                     |
 |  82 | [Rosling, Hans, Ola Rosling, and Anna Rosling Rönnlund. Factfulness.](summaries/82_rosling_factfulness.md)                                                                         | [Flatiron](https://us.macmillan.com/books/9781250123824/factfulness/)                                                      |
+|  83 | [Fishkin, James S. The Limits of Obligation.](summaries/83_fishkin_limits_of_obligation.md)                                                                                        | [EconBiz](https://www.econbiz.de/Record/the-limits-of-obligation-fishkin-james/10004014337)                                |
 
 ## Contribute
 
