@@ -91,6 +91,7 @@ useful to share the fruits of that labor.
 |  81 | [Yunus, Muhammad. Banker to the Poor.](summaries/81_yunus_banker_to_the_poor.md)                                                                                                   | [Publisher](https://www.hachettebookgroup.com/titles/muhammad-yunus/banker-to-the-poor/9781586481988/)                     |
 |  82 | [Rosling, Hans, Ola Rosling, and Anna Rosling Rönnlund. Factfulness.](summaries/82_rosling_factfulness.md)                                                                         | [Flatiron](https://us.macmillan.com/books/9781250123824/factfulness/)                                                      |
 |  83 | [Fishkin, James S. The Limits of Obligation.](summaries/83_fishkin_limits_of_obligation.md)                                                                                        | [EconBiz](https://www.econbiz.de/Record/the-limits-of-obligation-fishkin-james/10004014337)                                |
+|  84 | [Patel, Kamlesh D. Spiritual Anatomy.](summaries/84_patel_spiritual_anatomy.md)                                                                                                    | [Google Books](https://books.google.com/books/about/Spiritual_Anatomy.html?id=jBeoEAAAQBAJ)                                |
 
 ## Contribute
 
