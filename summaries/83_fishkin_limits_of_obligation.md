@@ -191,6 +191,18 @@ But that disagreement arises with three people just as readily as with three mil
 
 **A complicated welfare function is not a philosophical crisis.**
 
+### Overload in practice: sorting, information, and delegation
+
+In Chapter 18, Fishkin connects generalization back to overload (pp. 145–146). Even without imagining what would happen if everyone acted alike, actual groups of people are already cooperating in worthwhile activities. He lists 18 recent appeals for his money, time, or effort, ranging from UNICEF and Amnesty International to the Yale Alumni Fund and Connecticut Public Television. If the beneficial collective efforts of these groups generate individual obligations to participate, the sheer number of such causes threatens the cutoff for heroism and the robust zone of indifference.
+
+**GS:** There is a real practical problem here, but there is also a fairly familiar solution. Distinguish how much to give from where to give, how to discover opportunities, how to rank them, and how much effort to spend evaluating them. The organizations that happen to solicit us are a selected sample, not necessarily the best opportunities to improve welfare. Nor does every worthwhile cause generate a separate obligation to contribute: many opportunities compete for the same scarce resources.
+
+This is a resource allocation problem under costly information. A reasonable procedure is to determine a contribution budget in light of expected marginal welfare costs and benefits, delegate much of the evaluation to credible specialists (e.g., [GiveWell](https://www.givewell.org/) for the causes it evaluates), allocate resources using the best available evidence, and revisit the decision periodically. Further investigation is worthwhile only insofar as its expected benefits exceed its opportunity costs. Under reasonable assumptions, a rough rule of thumb may be approximately optimal given informational and computational constraints. There is no need to adjudicate every appeal individually.
+
+Fishkin anticipates the use of rules of thumb (p. 22), but notes that the underlying conduct would still be subject to moral requirements. Fair enough: the proposed solution addresses the practical burden of deciding and allocating, not his separate normative desire for a domain exempt from moral assessment. Why we need that stronger exemption remains to be established.
+
+The cost of deciding what is right is itself relevant to deciding what is right.
+
 ## 6. Utilitarianism and cooperation
 
 In the appendix, Fishkin discusses Donald Regan's *Utilitarianism and Cooperation* (1980).
