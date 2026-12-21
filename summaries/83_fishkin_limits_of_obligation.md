@@ -179,6 +179,14 @@ Why should the third determine my individual obligation when my action does not 
 
 It can be useful in evaluating collective policies and institutions. But that is a different decision problem. A universal moral criterion does not imply universally identical behavior. If everyone became a surgeon, society would collapse. That hardly establishes that becoming a surgeon is immoral.
 
+### Kantian generalization: universal rules versus uniform behavior
+
+In Chapter 16 (pp. 131–133), Fishkin distinguishes Lyons's utilitarian generalization, which preserves causally relevant circumstances, from a version he labels Kantian, which counts hypothetical threshold effects even when the individual's action does not actually contribute to crossing a threshold. He explicitly describes the latter as ignoring actual effects that depend on others' behavior (p. 133). This is another route to overload: hypothetical collective harms bring additional individual actions within the sphere of moral requirement.
+
+**GS:** The actual behavior of others can affect my marginal impact, my behavior can influence theirs, and coordination can improve joint outcomes. All three are accommodated by consequentialism. The additional claim that hypothetical collective consequences independently determine my obligations needs a separate normative justification.
+
+Consider Ewing's tax-evasion argument, quoted on p. 133: if an individual's excuse were accepted universally, nobody would pay taxes. But universalizing a decision rule is not the same as universalizing the behavior it prescribes in a particular context. If the rule permits noncontribution only when it is genuinely unnecessary, its prescriptions can change as others cease contributing. This does not guarantee efficient decentralized coordination; it does show that universal noncontribution does not logically follow. Fairness, institutional design, and enforcement deserve separate analysis. The objection concerns Fishkin's consequence-based version of Kantian generalization, not every formulation of Kant's categorical imperative.
+
 ### The genuinely interesting moral question
 
 Suppose individual noncooperation has absolutely no adverse consequences, including future, indirect, and probabilistic effects.
@@ -245,6 +253,16 @@ Why shouldn't they be? The dinner menu may have consequences for animal welfare.
 The fact that we do not habitually think about these matters morally tells us something about our psychology, not whether they have morally relevant consequences.
 
 Fishkin does anticipate two responses. Rules of thumb can simplify deliberation (p. 22), and there may be ties between equally good alternatives (p. 21, n. 2). Neither satisfies his stronger demand for a domain of conduct that raises no moral issue at all.
+
+### The welfare value of not having to optimize
+
+Matt Yglesias offers a useful illustration: at his son's swim meet, he bought bottled water without noticing a free fountain twenty feet away. The water itself added little welfare, but, as he observes, the ability to live without worrying about such small expenditures is a privilege of affluence unavailable to many poorer people.
+
+**GS:** This suggests a constructive interpretation of the zone of indifference. Freedom from constant vigilance, calculation, and financial anxiety has genuine welfare value. A sensible decision procedure may automate giving, concentrate attention on consequential choices, and use rough rules for small expenditures. The expected gains from further optimization must be weighed against its cognitive, emotional, and opportunity costs. This is the same value-of-information problem raised by Fishkin's charitable solicitations in Chapter 18.
+
+But the value of discretion does not establish an entitlement to a particular amount of it. We must also account for the welfare gains from extending that freedom to others who currently cannot afford it. The relevant trade-off is not merely between my convenience and someone else's consumption, but potentially between my convenience and their freedom from financial anxiety.
+
+A utilitarian can thus recognize the value of a practical zone of non-deliberation without assuming a domain of conduct exempt from moral assessment. Its optimal extent is an outcome of the welfare calculus, not an independently stipulated constraint.
 
 ### Freedom from obligation versus freedom from interference
 
