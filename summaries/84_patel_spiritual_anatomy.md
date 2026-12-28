@@ -1,6 +1,6 @@
 # Spiritual Anatomy: The Soul Rotates Counterclockwise
 
-Kamlesh D. Patel (Daaji), 2023. *Spiritual Anatomy: Meditation, Chakras, and the Journey to the Center.*
+Kamlesh D. Patel (Daaji), 2023. _Spiritual Anatomy: Meditation, Chakras, and the Journey to the Center._
 
 ## TL;DR
 
@@ -18,7 +18,7 @@ Creation proceeds from the Absolute to energy to matter. Spiritual development p
 
 ![The Story of Creation, p. 29](../src/84_patel_spiritual_anatomy/p29_story_of_creation.jpg)
 
-*The Story of Creation (p. 29).*
+_The Story of Creation (p. 29)._
 
 ## A brief history of Yogic Transmission
 
@@ -70,7 +70,7 @@ If you gloat, you disturb the first chakra. Smugness takes care of the second. Y
 
 ## Intracranial horticulture
 
-*“Points Near the Eighth Chakra: Chit Lake, Points of Passion, and Knowledge”*
+_“Points Near the Eighth Chakra: Chit Lake, Points of Passion, and Knowledge”_
 
 > If you were to draw one-inch lines from the seventh and eighth chakras toward the inside of your head, forming a triangle, the meeting point of those lines is where you’ll find these three points: Chit Lake, Knowledge Point, and Passion Point, bunched together like grapes.
 
