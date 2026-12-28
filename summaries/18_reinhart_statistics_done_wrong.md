@@ -7,7 +7,7 @@ people who may not have done a ton of stats.
 
 1. **Sig. Testing**
    - What is it? The p-value is the probability, under the assumption that there
-     is no true effect or no true difference, of collecting data that shows a
+     is no true effect or no true difference and the test's assumptions hold, of collecting data that shows a
      difference equal to or more extreme than what you actually observed.
 
    - Caveats:
@@ -16,7 +16,7 @@ people who may not have done a ton of stats.
      - small p can be arrived at by:
        - measuring a large effect imprecisely
        - a small effect very precisely
-     - p tracks sample size
+     - For a fixed nonzero effect, larger samples tend to give smaller p-values.
      - Fisher thought of p-value as an informal assessment of how surprising the
        data are. Neyman and Pearson argued that people should specify a false
        positive rate that they are comfortable with and then sig. testing !=
@@ -25,14 +25,11 @@ people who may not have done a ton of stats.
        experiment.
 
    - Confidence Interval
-     - If we run 100 identical tests, CI will include true param 95% of the
-       time.
+     - If we repeat the study with new samples, a 95% CI procedure covers the true parameter about 95% of the time in the long run.
      - Provide more info. than p values -> we know how much uncertainty
-     -
 
 2. **Power**
-   - The probability that we can successfully distinguish an effect of certain
-     size from pure luck assuming a particular FP rate
+   - The probability of rejecting the null for a given true effect size and a given false positive rate
 
    - Power is a function of
      - sample size
@@ -128,24 +125,25 @@ people who may not have done a ton of stats.
 4. The p-value and the base rate fallacy
 
    - What is it? Say you try 100 anti-cancer meds of which only 10 actually
-     work. You set p = .05. And say power = .8. So you detect 8 out of 10. You
-     also get 5 false positives because of the p-value (this is not quite right
-     but fine). Your success rate = 8/13. False discovery rate ~ 38%.
+     work. Set $\alpha = .05$ and power = .8. On average, you detect 8 of
+     the 10 that work and get $90 \times .05 = 4.5$ false positives.
+     For a randomly chosen drug that tests positive, the chance it works is
+     $8/(8 + 4.5) = 64\%$. The chance it doesn't is 36%.
 
      - If the base rate is low, FP is a serious concern
 
      - p = .0001 != 1 in 10k chance that the result is a fluke. Nope. Depends on
-       the base rate. p = chance of seeing a result as extreme as this if null
+       the base rate. p = chance of seeing a result at least as extreme as this if null
        is true. it doesn't tell us the chance that the medication works.
 
      - Math:
-       - $\pi$ = "null" hypothesis is not true
+       - $\pi$ = fraction of drugs that work, $\alpha$ = false positive rate,
+         $1-\beta$ = power.
+       - Among significant results, what fraction are true positives?
 
-       - $p(tp | stat_sig) = p (stat_sig | tp) * p (tp) / p (stat_sig)$
-         $= ((1 - \beta) * \pi )/ ( \alpha (1 - \pi) + \beta (1 - \pi))$
+         $P(\text{works}\mid\text{significant}) = \frac{(1-\beta)\pi}{(1-\beta)\pi+\alpha(1-\pi)}$
 
-       - if $\pi$ is 1/3, then $p(tp | stat_sig)$ ~ 89\%. If $\pi = 1/500$,
-         batting average ~ 3\%.
+       - If $\pi = 1/3$, batting average ~ 89%. If $\pi = 1/500$, batting average ~ 3%.
 
    - Consequences
      - where base rate is low, likely that most p < .05 are false
@@ -163,23 +161,27 @@ people who may not have done a ton of stats.
 5. Correction for Multiple Testing
 
    - What is it?
-     - FP increases. Chance of atleast one FP if sig. = .05 and you conduct n
-       independent tests = 1 - (1 - .05)^n
+     - With $n$ independent tests of true nulls, each with a 5% false
+       positive rate, the chance of at least one false positive is
+       $1-(1-.05)^n$.
 
    - How Common?
      - A survey of medical trials in the 1980s found that the average trial made
        30 therapeutic comparisons.
 
    - Fixes
-     - Bonferroni - If you conduct n tests, divide sig. by n. So .05/n
-       - Assumes all null hypotheses are true
-     - Benjamini-Hochberg:
-       - get p-value of each test.
-       - sort in ascending order with order denoted by i
-       - choose fdr --- q
-       - number of tests = m
-       - find largest p s.t. p \le iq/m
-         - think about basically i/m as what you are pro-rating by
+     - Bonferroni --- If you conduct $n$ tests, use $.05/n$ for each.
+       The chance of even one false positive is at most 5%, whichever nulls
+       are true and even if the tests are dependent.
+     - Benjamini-Hochberg
+       - Choose a target false discovery rate $q$. This is the expected
+         fraction of rejections that are false positives, counting the
+         fraction as zero if you reject nothing.
+       - Sort the $m$ p-values from smallest to largest.
+       - Find the largest rank $i$ with $p_{(i)} \le i q/m$. Reject through
+         rank $i$. If no rank qualifies, reject nothing.
+       - This controls the false discovery rate under independence and certain
+         forms of positive dependence.
 
 6. Diff. b/w Sig. and Non sig. may not be sig.
    - What it is?
@@ -187,7 +189,7 @@ people who may not have done a ton of stats.
      - Explanation:
        - dichotomization creates pathologies. .05 is sig. and .06 is not. It
          doesn't mean that one is diff. from the other.
-     - Say two drugs have the same effects. Say power is B for both. The chance
+     - Say two drugs have the same effects. Say the tests are independent and power is B for both. The chance
        we will discover one effect and not another = B (1 - B) + B (1 - B) (2
        drugs so you do it twice)
 
