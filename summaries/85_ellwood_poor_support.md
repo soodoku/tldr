@@ -99,8 +99,6 @@ Charles Murray argues in *Losing Ground* that the expansion of welfare made a nu
 - Between 1972 and 1984, the number of Black children in female-headed families rose by over 25%. The number on Aid to Families with Dependent Children (AFDC) fell by 15% (p. 60).
 - Across states in 1980, there was little sign that the more generous the combined AFDC and food stamp benefits, the greater the proportion of children living apart from one or both parents (Figure 3.8).
 
-**GS:** Ellwood calls the first comparison “devastating.” Why couldn't the availability of support affect a decision to leave a marriage even if one never collected? And changes in eligibility or take-up can readily drive the two series apart.
-
 ### A nice example of what can happen to a ratio
 
 Between 1960 and the early 1980s, births per 1,000 nonwhite women aged 15–44 fell from about 155 to 85. Births to unmarried women per 1,000 of the **same population** went from about 35 to 40. So the share of births outside marriage roughly doubled, largely because births within marriage plummeted (Figures 3.9 and 3.10).
