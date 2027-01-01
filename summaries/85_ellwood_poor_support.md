@@ -175,9 +175,23 @@ There's an odd asymmetry here. We ask whether the parents worked a reasonable nu
 
 [Jonathan Gruber](https://www.nber.org/papers/w7348) estimated that the median worker entering unemployment had enough financial assets to replace about two-thirds of the income lost during the spell. Almost a third couldn't replace even a tenth. Those with the longest spells tended to have less money going in.
 
-How much of that reflects a low saving rate out of a surplus and how much the absence of much of a surplus to begin with? I'd like to take a panel of families, put away, say, 10%, 25% or 50% of each year's income above some subsistence level, and draw down the balance in lean years. Once you've spent a dollar getting through one bad year you can't spend it again getting through the next. How much of the cumulative shortfall could each family cover? How much did it actually cover?
+How much did people have a chance to save? I took two four-year panels from the Medical Expenditure Panel Survey. Start each family off with nothing. In good years, put away a quarter of every dollar above the poverty line. In bad years, draw down the balance to make up as much of the shortfall as possible. Once you've spent a dollar getting through one bad year, you can't spend it again getting through the next.
 
-This would give us an estimate of the scope for self-insurance. A family that could cover a short interruption in earnings may have no reasonable way to insure itself against a permanent loss of earning capacity.
+Of the people below the poverty line in the fourth year, how many would have had enough put away to make up the entire shortfall?
+
+| Where was the family the year before? | 2021 | 2022 |
+|---|---:|---:|
+| At or above the poverty line | 59.2% | 56.6% |
+| Below it | 7.5% | 8.9% |
+| All | 28.7% | 25.6% |
+
+Most of the poor had been poor the year before (59% and 65%). Among children below the line in the fourth year, 17% and 16% lived in families whose simulated savings covered the full gap. The panels leave out children born too late to be followed all four years.
+
+What if the family had saved *every* dollar above the poverty line for three years? Even then, fewer than half (48% and 47%) would have had enough.
+
+What fraction of the total shortfall did savings cover, counting partial payments too? At the 25% saving rate, about 28% in the last year, measuring each gap as a fraction of the family's poverty line. Add up the shortfalls over all four years for the same people and the figure falls to 14–16%. We gave them nothing to start with.
+
+Both panels span the pandemic. Unlike Ellwood, I count cash transfers as income. We can say something about how much people could have put away under these assumptions. We still don't know how much they did put away. [Data, code, and estimates at other saving rates](../src/85_ellwood_poor_support/README.md).
 
 ## 5. Poverty among single-parent families
 
