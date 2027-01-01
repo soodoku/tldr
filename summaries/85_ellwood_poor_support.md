@@ -27,6 +27,8 @@ That's a back-of-the-envelope estimate. Some of the adults we counted were over 
 
 Americans value individual autonomy, work, family and community. In helping people we frequently run afoul of one or more of these commitments.
 
+**GS:** How much do Americans care that people work for their money? In December 1968, 32% favored having the government make up the difference if a family of four earned less than $3,200 a year. How many favored guaranteeing families with an employable wage earner enough work to earn $3,200 a year? **79%**. ([Gallup, via Coyle and Wildavsky, Tables 1–2](https://www.bostonfed.org/-/media/Documents/conference/30/conf30f.pdf#page=7).)
+
 ### Security and work
 
 Give someone money and you reduce the urgency of finding work. Take the money away as their earnings rise and you also reduce the reward for working.
@@ -63,7 +65,7 @@ Source: Table 2.1. Of $461.5 billion spent in 1984, $284.2 billion went to the e
 
 Social Security had a great deal going for it politically. You had worked for the money. You got it at an age when people didn't expect you to work. And much of the country had a stake in it.
 
-Ellwood credits intellectuals and bureaucrats with much of the initiative for the War on Poverty. By the late 1960s, Milton Friedman and James Tobin, among others, favored versions of a negative income tax. In 1969, fewer than a third of Americans favored guaranteeing a family of four $3,200 a year. Nixon's proposal foundered in part because conservatives thought it asked too little of recipients and liberals thought it asked too much (pp. 36–37).
+Ellwood credits intellectuals and bureaucrats with much of the initiative for the War on Poverty. By the late 1960s, Milton Friedman and James Tobin, among others, favored versions of a negative income tax. In 1969, Nixon proposed a variant. His proposal foundered in part because conservatives thought it asked too little of recipients and liberals thought it asked too much (pp. 36–37).
 
 Ellwood thinks a booming economy also makes for a more generous public (p. 39).
 
