@@ -101,9 +101,17 @@ Charles Murray argues in *Losing Ground* that the expansion of welfare made a nu
 
 ### A nice example of what can happen to a ratio
 
-Between 1960 and the early 1980s, births per 1,000 nonwhite women aged 15–44 fell from about 155 to 85. Births to unmarried women per 1,000 of the **same population** went from about 35 to 40. So the share of births outside marriage roughly doubled, largely because births within marriage plummeted (Figures 3.9 and 3.10).
+Between 1960 and 1983, the share of births outside marriage among nonwhite Americans more than doubled, from 22% to 50%. Yet births per 1,000 *unmarried* women fell from 98 to 72. How come? (See Figures 3.9 and 3.10.)
 
-**GS:** We'd still like to know how much of the decline in births to married women came from fewer women being married and how much from fewer births per married woman.
+| Births per 1,000 women aged 15–44, married and unmarried combined | 1960 | 1983 |
+| --- | ---: | ---: |
+| To unmarried women | 33 | 42 |
+| To married women | 120 | 42 |
+| Total | 153 | 83 |
+
+**GS:** The share of women who were married fell from about 66% to 43%. And births per 1,000 *married* women fell from 181 to 98. The first change accounts for about **42%** of the decline from 120 to 42, the second for **58%**. That's averaging the two orders in which you can change the marriage share and the birth rate.
+
+Calculated from [Vital Statistics of the United States, 1986, Tables 1-31 to 1-33](https://www.cdc.gov/nchs/data/vsus/nat86_1.pdf#page=69). The tables classify births by the child's race. I used the historical “all other” category and inferred the share married from the share of births outside marriage and the two birth rates. Figures rounded independently.
 
 ### Who stays together?
 
