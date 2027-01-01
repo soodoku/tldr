@@ -63,13 +63,29 @@ Perhaps the most important of the three, according to Ellwood. The better we do 
 
 Source: Table 2.1. Of $461.5 billion spent in 1984, $284.2 billion went to the elderly and $85.1 billion to the injured or disabled.
 
+**Update.** How much of the increase in spending since Ellwood wrote went to medical care? Here are the Bureau of Economic Analysis's figures for the whole period. Its definition differs enough from Ellwood's to give us 11.1% for 1984, when he gets 15.2%.
+
+| Government social benefits as a % of [national income](https://fred.stlouisfed.org/data/A032RC1A027NBEA) | 1960 | 1976 | 1984 | 2024 | 2025 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [All benefits to persons](https://fred.stlouisfed.org/data/A063RC1A027NBEA) | 5.1 | 11.0 | 11.1 | 18.2 | 18.7 |
+| [Medicare](https://fred.stlouisfed.org/data/W824RC1A027NBEA) and [Medicaid](https://fred.stlouisfed.org/data/W729RC1A027NBEA) | — | 2.1 | 3.0 | 8.4 | 8.6 |
+| All other benefits | 5.1 | 8.9 | 8.1 | 9.9 | 10.1 |
+
+Medicare and Medicaid alone account for about **three-quarters of the increase** between 1984 and 2024. The BEA doesn't break out Ellwood's second row by age and disability. [Annual figures, including Social Security, family assistance, food stamps and refundable tax credits](../src/85_ellwood_poor_support/evidence/benefits.csv).
+
 Social Security had a great deal going for it politically. You had worked for the money. You got it at an age when people didn't expect you to work. And much of the country had a stake in it.
 
 Ellwood credits intellectuals and bureaucrats with much of the initiative for the War on Poverty. By the late 1960s, Milton Friedman and James Tobin, among others, favored versions of a negative income tax. In 1969, Nixon proposed a variant. His proposal foundered in part because conservatives thought it asked too little of recipients and liberals thought it asked too much (pp. 36–37).
 
 Ellwood thinks a booming economy also makes for a more generous public (p. 39).
 
-**GS:** Plausible. But a recession ought to make it easier to appreciate how much getting a job depends on luck. And considerably more people have reason to think they might need help themselves.
+**GS:** Lose your job and you have an additional reason to want the government to spend more on the unemployed. In a panel of Americans surveyed before and during the Great Recession, [Yotam Margalit](https://doi.org/10.1017/S0003055412000603) estimates that losing a job raised the probability of supporting more spending on the poor and unemployed by 22–25 percentage points. The effect largely disappeared on finding work. Meanwhile, support in the panel as a whole *fell* from 55% in July 2007 to 47% in April 2009 (Table 2).
+
+How typical was that? Across 25 General Social Surveys from 1984 to 2024, adjusting for unemployment and a linear time trend, each additional percentage point of real GDP growth went with a **0.8 percentage point decline** in the share saying we spent too little on *assistance to the poor*. Leave out the Great Recession and pandemic surveys and the decline is 1.2 points. Use the previous year's economic conditions in the full sample and the growth estimate is +0.08. Ask about *welfare* and there's little relation either way.
+
+Across 21 American National Election Studies from 1972 to 2024, support for having Washington see to it that everyone has a job and a decent standard of living bore little relation to either growth or unemployment. [Data, code and estimates](../src/85_ellwood_poor_support/evidence/README.md#prosperity-and-generosity).
+
+There's a difficulty with using spending preferences to measure generosity. You could want to spend more on the poor during a recession simply because there are more of them.
 
 ## 3. The transformation of America's families
 
@@ -115,6 +131,21 @@ Between 1960 and 1983, the share of births outside marriage among nonwhite Ameri
 
 Calculated from [Vital Statistics of the United States, 1986, Tables 1-31 to 1-33](https://www.cdc.gov/nchs/data/vsus/nat86_1.pdf#page=69). The tables classify births by the child's race. I used the historical “all other” category and inferred the share married from the share of births outside marriage and the two birth rates. Figures rounded independently.
 
+**Update.** Does the same explanation hold for the country as a whole? Switching to all US births gets us around changes in how birth certificates record race.
+
+| US births per 1,000 women aged 15–44, married and unmarried combined | 1960 | 1983 | 2007 | 2024 |
+| --- | ---: | ---: | ---: | ---: |
+| To unmarried women | 6.3 | 13.3 | 27.5 | 21.3 |
+| To married women | 111.7 | 52.4 | 41.8 | 32.5 |
+| Total | 118.0 | 65.7 | 69.3 | 53.8 |
+| % of births outside marriage | 5.3 | 20.3 | 39.7 | 39.5 |
+
+From 1983 to 2007, the share of births outside marriage nearly doubled. This time, births to unmarried women per 1,000 women more than doubled too. From 2007 to 2024, the share barely budged. Births to both groups fell by about the same proportion. Per 1,000 *unmarried* women, births fell from 51.8 to 35.5.
+
+Among non-Hispanic Black mothers, the share of births outside marriage changed little between [2016](https://www.cdc.gov/nchs/data/nvsr/nvsr67/nvsr67_01.pdf#page=33) and [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf#page=4) (69.8% to 68.6%). Births per 1,000 unmarried non-Hispanic Black women fell from 58.3 to 46.4. These figures classify mothers by a single reported race.
+
+I multiplied the overall birth rate by the share of births to each group. Sources: NCHS [shares and unmarried birth rates](https://www.cdc.gov/nchs/data/databriefs/db162_table.pdf), general fertility rates for [1960](https://www.cdc.gov/nchs/data/hus/hus94.pdf#page=71), [1983](https://www.cdc.gov/nchs/data/vsus/nat92_1.pdf), [2007](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/62_09/Table12_2007.pdf) and [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf#page=4).
+
 ### Who stays together?
 
 **GS:** The percentage of women whose first marriage ended in separation or divorce within five years, by when they married.
@@ -127,6 +158,19 @@ Calculated from [Vital Statistics of the United States, 1986, Tables 1-31 to 1-3
 | College degree or more | 10.5 | 9.4 | 5.9 |
 
 Source: [McErlean, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8980992/). US women first married by 35. Education measured at interview. The gap between the extremes doubled. Very little changed among high school graduates.
+
+How far back does the widening gap go? We can get back to 1970 if we look at the first **ten years** of marriage.
+
+| Woman's education | 1970–74 | 1975–79 | 1980–84 | 1985–89 | 1990–94 | 2000–04 | 2005–09 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Less than high school | 28.5 | 31.2 | 31.5 | 31.6 | 39.7 | 29.0 | 41.6 |
+| High school | 32.2 | 33.4 | 31.0 | 30.8 | 35.3 | 36.4 | 29.4 |
+| Some college | 37.1 | 38.3 | 36.2 | 33.8 | 34.7 | 28.2 | 39.4 |
+| College degree or more | 24.3 | 27.0 | 20.4 | 17.7 | 16.7 | 17.1 | 14.2 |
+
+For women first married in 1970–74, the gap between high school and college graduates was 8 points. By 1990–94 it was nearly 19. Most of the widening came from college graduates staying married more often. In the early 1970s, the estimated risk was lower for women who hadn't finished high school than for high school graduates.
+
+Sources: [Steven Martin, Tables 1 and 3](https://www.russellsage.org/sites/default/files/u4/Martin_0.pdf#page=26) for 1970–94 (SIPP), [McErlean, Table 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC8980992/) for 2000–09 (NSFG). The later study restricts age at first marriage to 35 or younger. Both measure education at interview. The sources leave a gap in 1995–99.
 
 These are marriages, including those without children. [Musick and Michelmore](https://publica.org.au/wp-content/uploads/Musick-ChangeStabilityMarital-2015.pdf) examined the histories of couples living together when they had a child, including unmarried couples. Even after adjustment, the estimated odds of separation were about half as high for mothers with college degrees as for mothers with high school diplomas in the more recent survey.
 
@@ -150,7 +194,21 @@ Source: Table 4.1. One full-year, full-time worker or 1,750 hours a year between
 
 Only 6% of families working full-time were poor. Yet 44% of poor families worked full-time.
 
-Of the latter, 67% were non-Hispanic white, 46% lived in small towns or rural areas, and 51% had five or more members. Of the husbands, 37% hadn't finished high school and 9% were college graduates (Table 4.2).
+**Update.** In 2024, just 2.4% of married-couple families with children and at least one full-time, year-round worker were poor. Yet they accounted for 529,000 of the 1,164,000 poor married-couple families with children.
+
+| Married-couple families with children, 2024 | % of all | % poor | % of poor |
+| --- | ---: | ---: | ---: |
+| At least one full-time, year-round worker | 90.7 | 2.4 | 45.4 |
+| Someone worked, nobody full-time year-round | 7.7 | 21.2 | 34.5 |
+| Nobody worked | 1.6 | 59.1 | 20.1 |
+
+How often does the first group account for nearly half the poor? In [ten of the twelve years from 2013 through 2024](../src/85_ellwood_poor_support/evidence/families.csv), its share ranged from 44% to 52%. The exceptions were 2020 (33%) and 2021 (40%).
+
+There's a catch if we want to know how far *one* full-time job gets you. Most families in the first row had another worker. Among the 4.84 million families with just one worker, working full-time year-round, **8.2%** were poor.
+
+[Census, POV-06](https://www.census.gov/data/tables/time-series/demo/income-poverty/cps-pov/pov-06.2024.html) and [earlier tables and code](../src/85_ellwood_poor_support/evidence/README.md#work-and-poverty). Census counts cash transfers, includes any family member's work and requires a related child under 18. Two part-time jobs can't qualify a family for the first row. The last row tells us nothing about why nobody worked.
+
+Of Ellwood's full-time working poor families in 1984, 67% were non-Hispanic white, 46% lived in small towns or rural areas, and 51% had five or more members. Of the husbands, 37% hadn't finished high school and 9% were college graduates (Table 4.2).
 
 **GS:** How many people ought a full-time job to support? Depending on the answer, the fact that half these families had at least five members could figure pretty prominently in our explanation of their poverty.
 
