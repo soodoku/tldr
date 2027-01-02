@@ -92,7 +92,7 @@ useful to share the fruits of that labor.
 |  82 | [Rosling, Hans, Ola Rosling, and Anna Rosling Rönnlund. Factfulness.](summaries/82_rosling_factfulness.md)                                                                         | [Flatiron](https://us.macmillan.com/books/9781250123824/factfulness/)                                                      |
 |  83 | [Fishkin, James S. The Limits of Obligation.](summaries/83_fishkin_limits_of_obligation.md)                                                                                        | [EconBiz](https://www.econbiz.de/Record/the-limits-of-obligation-fishkin-james/10004014337)                                |
 |  84 | [Patel, Kamlesh D. Spiritual Anatomy.](summaries/84_patel_spiritual_anatomy.md)                                                                                                    | [Google Books](https://books.google.com/books/about/Spiritual_Anatomy.html?id=jBeoEAAAQBAJ)                                |
-|  85 | [Ellwood, David T. Poor Support: Poverty in the American Family.](summaries/85_ellwood_poor_support.md)                                                                            | [Book excerpt](https://gdsnet.org/EllwoodChapter1pp3-27.pdf)                                                               |
+|  85 | [Ellwood, David T. Poor Support: Poverty in the American Family.](summaries/85_ellwood_poor_support.md)                                                                            | [Google Books](https://books.google.com/books?id=_aq5AAAAIAAJ)                                                             |
 
 ## Contribute
 
