@@ -73,9 +73,16 @@ Of the 99 who do not have breast cancer, 9 will also test positive. Thus, a
 total of 10 women will test positive. How many of those who test positive
 actually have breast cancer?"
 
-- Create a tree
+- Create a tree. To keep the percentages in the first example exact, use
+  10,000 women.
+  - 100 have cancer. 90 test positive and 10 test negative.
+  - 9,900 don't. 891 test positive and 9,009 test negative.
+  - Of the 981 who test positive, 90 have cancer. That's about 9.2%.
 
-  Of the 1000:
+- [Reinhart's example](https://www.statisticsdonewrong.com/p-value.html#the-base-rate-fallacy-in-medical-testing)
+  uses different assumptions (0.8% have cancer, 90% sensitivity and about
+  7% false positives among those without cancer). His rounded counts for
+  1,000 women give 7 out of 77, or about 9.1%.
   - 992 no cancer
     - 70 positive
     - 922 negative

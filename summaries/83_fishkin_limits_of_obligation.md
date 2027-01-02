@@ -22,12 +22,12 @@ Fishkin introduces positive general obligations—duties to act that we owe othe
 
 The book develops two principal arguments:
 
-| Argument | Mechanism | What it threatens |
-|---|---|---|
-| Minimal altruism | Individually small costs accumulate into large costs. | Cutoff for heroism and zone of indifference. |
+| Argument             | Mechanism                                                   | What it threatens                                                                   |
+| -------------------- | ----------------------------------------------------------- | ----------------------------------------------------------------------------------- |
+| Minimal altruism     | Individually small costs accumulate into large costs.       | Cutoff for heroism and zone of indifference.                                        |
 | Moral generalization | Individually small effects become collectively significant. | Zone of indifference, unique classification, and ultimately the cutoff for heroism. |
 
-Fishkin calls violations of the first two substantive limits *overload* and incompatible moral classifications *non-equivalence*.
+Fishkin calls violations of the first two substantive limits _overload_ and incompatible moral classifications _non-equivalence_.
 
 The rest of the book is largely an exploration of these mechanisms across different principles of obligation.
 
@@ -49,7 +49,7 @@ There are three distinct properties of an action:
 
 The first two do not establish the third. In a sufficiently immoral society, ordinary decency might be considered heroic.
 
-Even the word *sacrifice* does considerable rhetorical work. A person earning $100,000 might describe giving $100 to famine relief as sacrificing a steak dinner. The lost pleasure is a real welfare cost, but why does that establish the contribution as optional?
+Even the word _sacrifice_ does considerable rhetorical work. A person earning $100,000 might describe giving $100 to famine relief as sacrificing a steak dinner. The lost pleasure is a real welfare cost, but why does that establish the contribution as optional?
 
 Repaying a debt also reduces one's resources, but we do not ordinarily regard repayment as heroic. Whether we are morally entitled to retain our resources is precisely what is at issue.
 
@@ -61,7 +61,7 @@ Why should these historically contingent expectations establish the limits of mo
 
 Moreover, whose moral intuitions are we consulting? Affluent Americans asked to contribute to famine relief, or Bangladeshis experiencing famine? Both have interests at stake. Privileging the intuitions of potential contributors is particularly questionable.
 
-Singer had already identified the methodological problem in *Famine, Affluence, and Morality* (1972):
+Singer had already identified the methodological problem in _Famine, Affluence, and Morality_ (1972):
 
 > If this is an explanation of our common distinction between duty and supererogation, however, it is not a justification of it.
 
@@ -133,7 +133,7 @@ There is no reason that responsibility should behave like a fixed quantity divid
 
 The second major branch of Fishkin's argument concerns moral generalization: evaluating individual conduct by asking what would happen if everyone acted similarly.
 
-C. D. Broad's metaphor of a *moral microscope* illustrates the idea. One person walking through a field may do negligible damage; a million people doing the same could destroy it.
+C. D. Broad's metaphor of a _moral microscope_ illustrates the idea. One person walking through a field may do negligible damage; a million people doing the same could destroy it.
 
 Fishkin also discusses voting, tax evasion, and energy conservation. An individual's failure to cooperate may appear inconsequential, while widespread noncooperation would be disastrous.
 
@@ -169,11 +169,11 @@ Utilitarianism does not assume that effects are additive, independent, homogeneo
 
 There are three distinct counterfactuals:
 
-| Counterfactual | What it measures |
-|---|---|
-| I change my behavior; others' behavior is held fixed. | Direct effect. |
-| I change my behavior; others are allowed to respond. | Total causal effect, including spillovers. |
-| Everyone hypothetically changes their behavior. | Effect of a collective intervention. |
+| Counterfactual                                        | What it measures                           |
+| ----------------------------------------------------- | ------------------------------------------ |
+| I change my behavior; others' behavior is held fixed. | Direct effect.                             |
+| I change my behavior; others are allowed to respond.  | Total causal effect, including spillovers. |
+| Everyone hypothetically changes their behavior.       | Effect of a collective intervention.       |
 
 Why should the third determine my individual obligation when my action does not cause those additional actions?
 
@@ -213,14 +213,14 @@ The cost of deciding what is right is itself relevant to deciding what is right.
 
 ## 6. Utilitarianism and cooperation
 
-In the appendix, Fishkin discusses Donald Regan's *Utilitarianism and Cooperation* (1980).
+In the appendix, Fishkin discusses Donald Regan's _Utilitarianism and Cooperation_ (1980).
 
 Consider two individuals, Whiff and Poof, who independently decide whether to push a button. The numbers represent aggregate welfare (p. 173):
 
-| | Poof pushes | Poof does not push |
-|---|---:|---:|
-| Whiff pushes | 10 | 0 |
-| Whiff does not push | 0 | 6 |
+|                     | Poof pushes | Poof does not push |
+| ------------------- | ----------: | -----------------: |
+| Whiff pushes        |          10 |                  0 |
+| Whiff does not push |           0 |                  6 |
 
 If neither pushes, neither can improve welfare by unilaterally changing their behavior. Yet both pushing is collectively preferable.
 
@@ -329,7 +329,7 @@ This is closely related to optimal taxation.
 
 What happens if nine people refuse to contribute?
 
-Liam Murphy's *Moral Demands in Nonideal Theory* (2000) proposes limits on the additional burdens conscientious individuals must bear because of others' noncompliance.
+Liam Murphy's _Moral Demands in Nonideal Theory_ (2000) proposes limits on the additional burdens conscientious individuals must bear because of others' noncompliance.
 
 But why transfer the costs of noncompliance to innocent beneficiaries? That requires a separate theory of fairness.
 
@@ -371,11 +371,11 @@ The question is not how much morality can demand of us. The question is what we 
 ## Related readings
 
 - Peter Singer (1972). [Famine, Affluence, and Morality](https://www.givingwhatwecan.org/get-involved/videos-books-and-essays/famine-affluence-and-morality-peter-singer).
-- J. O. Urmson (1958). *Saints and Heroes*.
-- Robert Nozick (1974). *Anarchy, State, and Utopia*.
+- J. O. Urmson (1958). _Saints and Heroes_.
+- Robert Nozick (1974). _Anarchy, State, and Utopia_.
 - Peter Singer (1975). [The Right to Be Rich or Poor](https://www.nybooks.com/articles/1975/03/06/the-right-to-be-rich-or-poor/).
-- David Lyons (1965). *Forms and Limits of Utilitarianism*.
-- Donald Regan (1980). *Utilitarianism and Cooperation*.
-- Jeremy Waldron (1981). *A Right to Do Wrong*.
-- Shelly Kagan (1989). *The Limits of Morality*.
-- Liam Murphy (2000). *Moral Demands in Nonideal Theory*.
+- David Lyons (1965). _Forms and Limits of Utilitarianism_.
+- Donald Regan (1980). _Utilitarianism and Cooperation_.
+- Jeremy Waldron (1981). _A Right to Do Wrong_.
+- Shelly Kagan (1989). _The Limits of Morality_.
+- Liam Murphy (2000). _Moral Demands in Nonideal Theory_.
