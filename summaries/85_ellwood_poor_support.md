@@ -133,18 +133,36 @@ Calculated from [Vital Statistics of the United States, 1986, Tables 1-31 to 1-3
 
 **Update.** Does the same explanation hold for the country as a whole? Switching to all US births gets us around changes in how birth certificates record race.
 
+**Of all US births, what percentage were to unmarried women?**
+
+| Share of US births | 1960 | 1983 | 2007 | 2024 |
+| --- | ---: | ---: | ---: | ---: |
+| To unmarried women | 5.3% | 20.3% | 39.7% | 39.5% |
+| To married women | 94.7% | 79.7% | 60.3% | 60.5% |
+
+**How did we get there?**
+
 | US births per 1,000 women aged 15–44, married and unmarried combined | 1960 | 1983 | 2007 | 2024 |
 | --- | ---: | ---: | ---: | ---: |
 | To unmarried women | 6.3 | 13.3 | 27.5 | 21.3 |
 | To married women | 111.7 | 52.4 | 41.8 | 32.5 |
 | Total | 118.0 | 65.7 | 69.3 | 53.8 |
-| % of births outside marriage | 5.3 | 20.3 | 39.7 | 39.5 |
 
 From 1983 to 2007, the share of births outside marriage nearly doubled. This time, births to unmarried women per 1,000 women more than doubled too. From 2007 to 2024, the share barely budged. Births to both groups fell by about the same proportion. Per 1,000 *unmarried* women, births fell from 51.8 to 35.5.
 
 Among non-Hispanic Black mothers, the share of births outside marriage changed little between [2016](https://www.cdc.gov/nchs/data/nvsr/nvsr67/nvsr67_01.pdf#page=33) and [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf#page=4) (69.8% to 68.6%). Births per 1,000 unmarried non-Hispanic Black women fell from 58.3 to 46.4. These figures classify mothers by a single reported race.
 
 I multiplied the overall birth rate by the share of births to each group. Sources: NCHS [shares and unmarried birth rates](https://www.cdc.gov/nchs/data/databriefs/db162_table.pdf), general fertility rates for [1960](https://www.cdc.gov/nchs/data/hus/hus94.pdf#page=71), [1983](https://www.cdc.gov/nchs/data/vsus/nat92_1.pdf), [2007](https://ftp.cdc.gov/pub/Health_Statistics/NCHS/Publications/NVSR/62_09/Table12_2007.pdf) and [2024](https://www.cdc.gov/nchs/data/nvsr/nvsr75/nvsr75-02.pdf#page=4).
+
+### How many children ever live with a single parent?
+
+**GS:** Some unmarried parents live together. Some married parents separate. How much difference does each make?
+
+Take 100 American children. At early 1990s rates, about 27 would have been born to unmarried mothers. In 11 cases the parents lived together, leaving 16 born to mothers without a partner in the household. Another 35 would experience a breakup of their parents' marriage or cohabiting union by age 15.
+
+So **16 in 100 at birth, 51 in 100 at some point by age 15**. How much of childhood did that add up to? Averaged over *all* children, 2.7 of the first 15 years, or 18%.
+
+[Heuveline, Timberlake and Furstenberg, Tables 1 and 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC3928681/). The authors used union histories to estimate what would happen if early 1990s rates persisted. They counted time with a mother who had neither a spouse nor a cohabiting partner. These are historical estimates. We can't read off today's figure from the 39.5% above.
 
 ### Who stays together?
 
